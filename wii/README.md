@@ -120,7 +120,7 @@ Each release carries all four zips; each app only installs its own.
 
 ## Building
 
-You need devkitPro with devkitPPC and libogc (Wii), wut and wiiu-sdl2
+You need devkitPro with devkitPPC and libogc2 (Wii), wut and wiiu-sdl2
 (Wii U), perl, and a C/C++ compiler for your own computer: the 68k emulator
 core (`cpuemu.cpp` and its tables) is generated at build time by Basilisk
 II's `build68k` and `gencpu`, which run on the build machine, and the

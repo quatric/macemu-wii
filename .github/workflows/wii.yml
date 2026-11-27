@@ -19,7 +19,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    container: devkitpro/devkitppc:latest
+    container: ${{ matrix.console == 'wii' && 'ghcr.io/extremscorner/libogc2:latest' || 'devkitpro/devkitppc:latest' }}
     strategy:
       fail-fast: false
       matrix:

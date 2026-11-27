@@ -64,7 +64,7 @@ static void power_button_cb(void)
 	shutdown_requested = true;
 }
 
-static void reset_button_cb(u32 irq, void *ctx)
+static void reset_button_cb(void)
 {
 	reset_requested = true;
 }
