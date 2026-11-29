@@ -74,3 +74,10 @@ SheepShaver runs with varying degree of functionality on the following systems:
 
 # More information
 * [Detailed README for Basilisk II](/BasiliskII/README.md)
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
