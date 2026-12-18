@@ -503,6 +503,9 @@ void plat_osk_read(osk_input *in)
 
 static wiiupdate_popup update_popup;
 
+/* Crash reports go here, only if the user presses A after a crash */
+#define CRASH_DSN "https://5adacdd23a7aa9e0a641127908a805e3@o107347.ingest.us.sentry.io/4512624664772608"
+
 void plat_update_start(void)
 {
 	static const char *const update_files[] = { "boot.dol", "meta.xml", "icon.png", NULL };
@@ -511,6 +514,7 @@ void plat_update_start(void)
 	// one release carries Basilisk II and SheepShaver: only take our zip
 	WIIUPDATE_SetAssetName(UPDATE_ASSET);
 	WIIUPDATE_Start(UPDATE_OWNER, UPDATE_REPO, APP_VERSION);
+	WIIUPDATE_CrashInit("macemu-wii", APP_VERSION, CRASH_DSN, nullptr); /* the update popup asks first */
 }
 
 int plat_update_popup(uint32 wpad_down, plat_popup *p)
